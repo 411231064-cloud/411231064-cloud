@@ -1,0 +1,12 @@
+{
+  "name": "kp-agung",
+  "version": "1.0.0",
+  "description": "Bakmi Premium - Aplikasi Pemesanan Makanan (KP Agung)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["bakmi", "food-ordering", "kp-agung"],
+  "license": "ISC"
+}
